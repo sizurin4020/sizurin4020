@@ -17,5 +17,6 @@ Blender / Maya / Unreal Engine 5 / Substance 3D Painter / After Effects / Illust
 
 ---
 
-ポートフォリオは ViViViT に掲載しています。
+ポートフォリオは ViViViT に掲載しています
+
 https://www.vivivit.com/sizurin
