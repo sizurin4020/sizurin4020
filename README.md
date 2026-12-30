@@ -1,16 +1,21 @@
-## Hi there 👋
+# sizurin
 
-<!--
-**sizurin4020/sizurin4020** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+3DCGクリエイター（学生）
 
-Here are some ideas to get you started:
+モデリングを中心に制作
+バイブコーディングでBlenderの作業を楽にするアドオンを開発
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 制作
+
+- **モデリング** — ゲーム向けキャラモデル・室内造形・セルルックキャラなど
+- **アニメーション** — 手付けのキャラクターアニメーション
+- **ツール開発** — Blenderアドオン（Custom Pie Menu など）
+
+## 使用ツール
+
+Blender / Maya / Unreal Engine 5 / Substance 3D Painter / After Effects / Illustrator
+
+---
+
+ポートフォリオは ViViViT に掲載しています。
+https://www.vivivit.com/sizurin
